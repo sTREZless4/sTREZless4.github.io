@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,600&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Bebas+Neue&family=Caveat:wght@600;700&family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Fredoka:wght@500;600;700&family=Jost:ital,wght@0,400;0,500;0,600;1,400&family=Nunito+Sans:wght@400;600;700;800&family=Oswald:wght@500;600;700&family=Pinyon+Script&family=Yellowtail&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,600&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Bebas+Neue&family=Caveat:wght@600;700&family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Fredoka:wght@500;600;700&family=Jost:ital,wght@0,400;0,500;0,600;1,400&family=Nunito+Sans:wght@400;600;700;800&family=Oswald:wght@500;600;700&family=Pinyon+Script&family=Pirata+One&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Yellowtail&display=swap" rel="stylesheet" />
     <style>
       button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
       * { box-sizing: border-box; }
@@ -596,106 +596,114 @@
       .show-slide-foot{ padding:1rem 1.15rem 1.15rem; border-top:1px solid var(--line); background:var(--surface); }
       .show-slide-foot b{ display:block; font-size:1.02rem; font-weight:800; }
       .show-slide-foot span{ display:block; font-size:.88rem; color:var(--ink-2); margin-top:.2rem; line-height:1.45; }
-      /* Per-site preview systems — each slide wears that business's own locked palette & type */
-      .pv-bj .pv-hero{ background:linear-gradient(150deg,#12315e,#0a1931 55%,#3d0a12); color:#eef2f8; font-family:"Barlow",sans-serif; }
-      .pv-bj .pv-kicker{ color:#f0343f; font-family:"Barlow Condensed",sans-serif; font-size:.85rem; }
-      .pv-bj .pv-title{ font-family:"Barlow Condensed",sans-serif; font-weight:700; text-transform:uppercase; font-size:clamp(2rem,6.5vw,3.1rem); }
-      .pv-bj .pv-sub{ color:#c7ccd4; }
-      .pv-bj .pv-btn{ background:#d9232e; color:#fff; font-family:"Barlow Condensed",sans-serif; text-transform:uppercase; letter-spacing:.06em; font-size:.95rem; }
-      .pv-bj .pv-btn.ghost{ background:transparent; border:1px solid #c7ccd4; color:#eef2f8; }
-      .pv-bj .pv-chips span{ border:1px solid rgba(199,204,212,.4); color:#c7ccd4; }
-      .pv-gob .pv-hero{ background:#f3eee1; color:#20241d; font-family:"Barlow",sans-serif; }
-      .pv-gob .pv-kicker{ color:#c2531b; }
-      .pv-gob .pv-title{ font-family:"Barlow Condensed",sans-serif; font-weight:700; text-transform:uppercase; font-size:clamp(2rem,6.5vw,3.1rem); color:#1d2f22; }
-      .pv-gob .pv-title em{ font-style:normal; color:#c2531b; }
-      .pv-gob .pv-sub{ color:#4c5344; }
-      .pv-gob .pv-btn{ background:#2c4632; color:#f7f2e3; }
-      .pv-gob .pv-btn.ghost{ background:transparent; border:1.5px solid #b98a2f; color:#7c5c14; }
-      .pv-gob .pv-chips span{ background:#efe8d6; border:1px solid #d8cfb6; color:#4c5344; }
-      .pv-jays .pv-hero{ background:linear-gradient(160deg,#241736,#171021 70%); color:#f4f2fa; font-family:"Barlow",sans-serif; }
-      .pv-jays .pv-kicker{ color:#ffc400; }
-      .pv-jays .pv-title{ font-family:"Barlow Condensed",sans-serif; font-weight:700; font-style:italic; text-transform:uppercase; font-size:clamp(2rem,6.5vw,3.1rem); }
-      .pv-jays .pv-title em{ font-style:italic; color:#ffc400; }
-      .pv-jays .pv-sub{ color:#cfc8e4; }
-      .pv-jays .pv-btn{ background:#ffc400; color:#241a00; }
-      .pv-jays .pv-btn.ghost{ background:transparent; border:1px solid #7c3aed; color:#d9ccff; }
-      .pv-jays .pv-chips span{ background:#241736; border:1px solid #3a2d55; color:#cfc8e4; }
-      .pv-russell .pv-hero{ background:#07090c; color:#eef3f8; font-family:"Barlow",sans-serif; }
-      .pv-russell .pv-kicker{ color:#2e9bff; }
-      .pv-russell .pv-title{ font-family:"Barlow Condensed",sans-serif; font-weight:700; text-transform:uppercase; font-size:clamp(1.9rem,6vw,2.9rem); }
-      .pv-russell .pv-title em{ font-style:normal; color:#e8a33d; }
-      .pv-russell .pv-sub{ color:#a9bac9; }
-      .pv-russell .pv-btn{ background:#0b6fd6; color:#fff; }
-      .pv-russell .pv-btn.ghost{ background:transparent; border:1px solid #26313d; color:#eef3f8; }
-      .pv-russell .pv-chips span{ background:#10161d; border:1px solid #26313d; color:#a9bac9; }
-      .pv-pelico .pv-hero{ background:#131518; color:#f4f1ea; font-family:"Barlow",sans-serif; }
-      .pv-pelico .pv-kicker{ color:#f5c542; }
-      .pv-pelico .pv-title{ font-family:"Barlow Condensed",sans-serif; font-weight:700; text-transform:uppercase; font-size:clamp(2rem,6.5vw,3.1rem); }
-      .pv-pelico .pv-title em{ font-style:normal; color:#e02340; }
-      .pv-pelico .pv-sub{ color:#b9bdc2; }
-      .pv-pelico .pv-btn{ background:#c8102e; color:#fff; }
-      .pv-pelico .pv-btn.ghost{ background:transparent; border:1px solid #d9a514; color:#f5c542; }
-      .pv-pelico .pv-chips span{ background:#1d2024; border:1px solid #33373d; color:#d8d5cc; }
-      .pv-escondido .pv-hero{ background:linear-gradient(165deg,#41657e,#2e4c61 60%,#21394a); color:#fdfcf8; font-family:"Archivo",sans-serif; }
-      .pv-escondido .pv-kicker{ color:#f0c987; }
-      .pv-escondido .pv-title{ font-family:"Cinzel",serif; font-weight:700; font-size:clamp(1.65rem,5.4vw,2.5rem); line-height:1.12; }
-      .pv-escondido .pv-sub{ color:#dbe5ec; }
-      .pv-escondido .pv-btn{ background:#7c1f2e; color:#fdfcf8; }
-      .pv-escondido .pv-btn.ghost{ background:rgba(253,252,248,.1); border:1px solid rgba(255,255,255,.45); color:#fdfcf8; }
-      .pv-escondido .pv-chips span{ border:1px solid rgba(255,255,255,.3); color:#e8eef2; }
-      .pv-escondido .pv-lang{ display:inline-flex; border:1px solid rgba(255,255,255,.45); border-radius:999px; overflow:hidden; font-size:.72rem; font-weight:700; letter-spacing:.08em; }
-      .pv-escondido .pv-lang b{ background:#fdfcf8; color:#21394a; padding:.3rem .6rem; }
-      .pv-escondido .pv-lang span{ padding:.3rem .6rem; color:#fdfcf8; }
-      .pv-twisted .pv-hero{ background:linear-gradient(160deg,#43152b,#2c0d1c 75%); color:#f6e3da; font-family:"Jost",sans-serif; }
-      .pv-twisted .pv-kicker{ color:#e0a184; }
-      .pv-twisted .pv-script{ font-family:"Pinyon Script",cursive; font-size:clamp(1.5rem,4.5vw,2rem); color:#e0a184; line-height:1; }
-      .pv-twisted .pv-title{ font-family:"Cormorant Garamond",serif; font-weight:600; font-size:clamp(1.9rem,6vw,2.9rem); }
-      .pv-twisted .pv-sub{ color:#d9bcae; }
-      .pv-twisted .pv-btn{ background:#c98a6b; color:#2c0d1c; }
-      .pv-twisted .pv-btn.ghost{ background:transparent; border:1px solid #c9a24b; color:#e9cf8f; }
-      .pv-twisted .pv-chips span{ border:1px solid rgba(224,161,132,.4); color:#eec9bc; }
-      .pv-kbeauty .pv-hero{ background:#faf5f1; color:#37202e; font-family:"Jost",sans-serif; }
-      .pv-kbeauty .pv-kicker{ color:#ae4e68; }
-      .pv-kbeauty .pv-title{ font-family:"Cormorant Garamond",serif; font-weight:600; font-style:italic; font-size:clamp(1.9rem,6vw,2.9rem); color:#472540; }
-      .pv-kbeauty .pv-sub{ color:#7c5e6d; }
-      .pv-kbeauty .pv-btn{ background:#472540; color:#faedef; border-radius:60% 60% 60% 60% / 130% 130% 90% 90%; }
-      .pv-kbeauty .pv-btn.ghost{ background:transparent; border:1px solid #b98a4b; color:#8a652f; border-radius:999px; }
-      .pv-kbeauty .pv-chips span{ background:#f1dde0; color:#93405a; }
-      .pv-kirby .pv-hero{ background:linear-gradient(170deg,#4a2c17,#2e1a0e 80%); color:#faf3e7; font-family:"Barlow",sans-serif; }
-      .pv-kirby .pv-kicker{ color:#e8d3ae; }
-      .pv-kirby .pv-script{ font-family:"Yellowtail",cursive; font-size:clamp(1.6rem,5vw,2.1rem); color:#e8d3ae; line-height:1; }
-      .pv-kirby .pv-title{ font-family:"Oswald",sans-serif; font-weight:600; text-transform:uppercase; font-size:clamp(1.8rem,5.8vw,2.7rem); }
-      .pv-kirby .pv-board{ margin-top:1rem; background:#faf3e7; color:#2b1a10; border-radius:10px; padding:.7rem .9rem; display:flex; flex-wrap:wrap; gap:.35rem 1.1rem; font-family:"Oswald",sans-serif; font-size:.85rem; letter-spacing:.03em; max-width:30rem; }
-      .pv-kirby .pv-board b{ color:#b3352b; }
-      .pv-kirby .pv-btn{ background:#b3352b; color:#fffaf0; }
-      .pv-kirby .pv-btn.ghost{ background:transparent; border:1px solid #c99e67; color:#e8d3ae; }
-      .pv-kirby .pv-chips span{ border:1px solid rgba(201,158,103,.45); color:#e8d3ae; }
-      .pv-corner .pv-hero{ background:#faf7f1; color:#1c1712; font-family:"Barlow",sans-serif; }
-      .pv-corner .pv-pole{ height:10px; border-radius:99px; background:repeating-linear-gradient(135deg,#8c2321 0 14px,#ffffff 14px 28px,#2e4a62 28px 42px,#ffffff 42px 56px); border:1px solid #ddd3c2; max-width:340px; }
-      .pv-corner .pv-kicker{ color:#8c2321; margin-top:.9rem; }
-      .pv-corner .pv-title{ font-family:"Bebas Neue",sans-serif; font-weight:400; letter-spacing:.02em; font-size:clamp(2.2rem,7vw,3.4rem); }
-      .pv-corner .pv-title em{ font-style:normal; color:#8c2321; }
-      .pv-corner .pv-sub{ color:#5c5347; }
-      .pv-corner .pv-btn{ background:#1c1712; color:#faf7f1; }
-      .pv-corner .pv-btn.ghost{ background:transparent; border:1.5px solid #a87f24; color:#7c5c14; }
-      .pv-corner .pv-chips span{ background:#f1ebe1; border:1px solid #ddd3c2; color:#5c5347; }
-      .pv-bloom .pv-hero{ background:linear-gradient(160deg,#5b2743,#42203a 75%); color:#f9efe9; font-family:"Jost",sans-serif; }
-      .pv-bloom .pv-kicker{ color:#f3d3dc; }
-      .pv-bloom .pv-title{ font-family:"Cormorant Garamond",serif; font-weight:600; font-size:clamp(1.9rem,6vw,2.9rem); }
-      .pv-bloom .pv-title em{ color:#e9a7bc; }
-      .pv-bloom .pv-sub{ color:#dec3cd; }
-      .pv-bloom .pv-btn{ background:#b44e6e; color:#fff; }
-      .pv-bloom .pv-btn.ghost{ background:transparent; border:1px solid #75855f; color:#ccd8b8; }
-      .pv-bloom .pv-chips span{ border:1px solid rgba(243,211,220,.35); color:#f3d3dc; }
-      .pv-tn .pv-hero{ background:#fffbeb; color:#26251f; font-family:"Nunito Sans",sans-serif; }
-      .pv-tn .pv-kicker{ color:#0e5a5a; }
-      .pv-tn .pv-title{ font-family:"Fredoka",sans-serif; font-weight:600; font-size:clamp(1.8rem,5.8vw,2.7rem); color:#0a4444; line-height:1.08; }
-      .pv-tn .pv-title em{ font-style:normal; color:#147a7a; }
-      .pv-tn .pv-hand{ font-family:"Caveat",cursive; font-size:1.35rem; color:#8a6400; }
-      .pv-tn .pv-sub{ color:#5f5d52; }
-      .pv-tn .pv-btn{ background:#147a7a; color:#fff; }
-      .pv-tn .pv-btn.ghost{ background:#ffc91f; border:none; color:#26251f; }
-      .pv-tn .pv-chips span{ background:#e3f1ee; color:#0e5a5a; }
+      /* Per-example preview systems — every fictional example wears its own palette, type & layout */
+      .pv-coffee .pv-hero{ background:#f6efe3; color:#33241a; font-family:"Barlow",sans-serif; text-align:center; align-items:center; }
+      .pv-coffee .pv-kicker{ color:#a35a24; }
+      .pv-coffee .pv-title{ font-family:"Cormorant Garamond",serif; font-weight:700; font-size:clamp(2.1rem,6.5vw,3.2rem); }
+      .pv-coffee .pv-title em{ font-style:italic; color:#a35a24; }
+      .pv-coffee .pv-sub{ color:#6d5747; margin-inline:auto; }
+      .pv-coffee .pv-ctas{ justify-content:center; }
+      .pv-coffee .pv-btn{ background:#33241a; color:#f6efe3; border-radius:4px; }
+      .pv-coffee .pv-btn.ghost{ background:transparent; border:1px solid #a35a24; color:#8a4a1e; }
+      .pv-coffee .pv-menu{ margin-top:1.1rem; width:min(26rem,100%); border-top:1px solid #d9c8ae; border-bottom:1px solid #d9c8ae; padding:.55rem .2rem; display:flex; justify-content:space-between; gap:1rem; font-family:"IBM Plex Mono",monospace; font-size:.74rem; letter-spacing:.05em; color:#6d5747; }
+      .pv-coffee .pv-menu b{ color:#33241a; }
+      .pv-coffee .pv-chips{ justify-content:center; }
+      .pv-coffee .pv-chips span{ border:1px solid #d9c8ae; color:#6d5747; }
+      .pv-boutique .pv-hero{ background:#fbf8f4; color:#23201d; font-family:"Jost",sans-serif; }
+      .pv-boutique .pv-kicker{ color:#9a7b4f; letter-spacing:.34em; }
+      .pv-boutique .pv-title{ font-family:"Playfair Display",serif; font-weight:500; font-style:italic; font-size:clamp(2rem,6.2vw,3rem); }
+      .pv-boutique .pv-sub{ color:#6f675e; font-weight:400; }
+      .pv-boutique .pv-btn{ background:#23201d; color:#fbf8f4; border-radius:0; letter-spacing:.14em; text-transform:uppercase; font-size:.76rem; }
+      .pv-boutique .pv-btn.ghost{ background:transparent; border:1px solid #23201d; color:#23201d; }
+      .pv-boutique .pv-rule{ width:56px; height:1px; background:#9a7b4f; margin-top:1.2rem; }
+      .pv-boutique .pv-chips span{ border:1px solid #ddd2c2; color:#6f675e; border-radius:0; letter-spacing:.12em; text-transform:uppercase; font-size:.64rem; }
+      .pv-roof .pv-hero{ background:linear-gradient(175deg,#232a31,#161b20 70%); color:#eef1f3; font-family:"Barlow",sans-serif; border-top:8px solid #e86a17; }
+      .pv-roof .pv-kicker{ color:#f59b4c; }
+      .pv-roof .pv-title{ font-family:"Oswald",sans-serif; font-weight:700; text-transform:uppercase; font-size:clamp(2rem,6.5vw,3.1rem); }
+      .pv-roof .pv-title em{ font-style:normal; color:#e86a17; }
+      .pv-roof .pv-sub{ color:#aeb9c1; }
+      .pv-roof .pv-btn{ background:#e86a17; color:#161b20; border-radius:4px; font-family:"Oswald",sans-serif; text-transform:uppercase; letter-spacing:.06em; }
+      .pv-roof .pv-btn.ghost{ background:transparent; border:1px solid #5a6771; color:#eef1f3; }
+      .pv-roof .pv-chips span{ background:#1d242b; border:1px solid #39434d; color:#c3ccd3; border-radius:4px; }
+      .pv-fit .pv-hero{ background:#0c0e0a; color:#f2f5e9; font-family:"Archivo",sans-serif; }
+      .pv-fit .pv-kicker{ color:#c8f542; }
+      .pv-fit .pv-title{ font-weight:900; font-style:italic; text-transform:uppercase; font-size:clamp(2.3rem,7.5vw,3.6rem); letter-spacing:-.02em; }
+      .pv-fit .pv-title em{ font-style:italic; color:#c8f542; }
+      .pv-fit .pv-sub{ color:#b9c0ab; }
+      .pv-fit .pv-btn{ background:#c8f542; color:#0c0e0a; border-radius:2px; font-weight:900; text-transform:uppercase; }
+      .pv-fit .pv-btn.ghost{ background:transparent; border:1px solid #c8f542; color:#c8f542; }
+      .pv-fit .pv-chips span{ border:1px solid #39402c; color:#c8f542; border-radius:2px; text-transform:uppercase; }
+      .pv-truck .pv-hero{ background:linear-gradient(165deg,#c22e1f,#931d12 75%); color:#fdf3df; font-family:"Barlow",sans-serif; }
+      .pv-truck .pv-script{ font-family:"Yellowtail",cursive; font-size:clamp(1.6rem,5vw,2.2rem); color:#ffc93c; line-height:1; }
+      .pv-truck .pv-kicker{ color:#ffd9a8; margin-top:.5rem; }
+      .pv-truck .pv-title{ font-family:"Bebas Neue",sans-serif; font-weight:400; letter-spacing:.02em; font-size:clamp(2.4rem,7.5vw,3.6rem); }
+      .pv-truck .pv-sub{ color:#f6ddba; }
+      .pv-truck .pv-ticket{ margin-top:1.05rem; max-width:30rem; border:2px dashed rgba(253,243,223,.55); border-radius:10px; padding:.6rem .9rem; font-family:"IBM Plex Mono",monospace; font-size:.74rem; letter-spacing:.05em; color:#fdf3df; }
+      .pv-truck .pv-ticket b{ color:#ffc93c; }
+      .pv-truck .pv-btn{ background:#ffc93c; color:#5f130a; }
+      .pv-truck .pv-btn.ghost{ background:transparent; border:1px solid #fdf3df; color:#fdf3df; }
+      .pv-truck .pv-chips span{ background:rgba(0,0,0,.18); border:1px solid rgba(253,243,223,.35); color:#fdf3df; }
+      .pv-law .pv-hero{ background:#101d2c; color:#e9e4d6; font-family:"Barlow",sans-serif; text-align:center; align-items:center; }
+      .pv-law .pv-kicker{ color:#c9a24b; letter-spacing:.3em; }
+      .pv-law .pv-title{ font-family:"Cinzel",serif; font-weight:700; font-size:clamp(1.9rem,6vw,2.9rem); line-height:1.14; }
+      .pv-law .pv-sub{ color:#b3bcc7; margin-inline:auto; }
+      .pv-law .pv-ctas{ justify-content:center; }
+      .pv-law .pv-btn{ background:#c9a24b; color:#101d2c; border-radius:2px; letter-spacing:.1em; text-transform:uppercase; font-size:.78rem; }
+      .pv-law .pv-btn.ghost{ background:transparent; border:1px solid #5a6a7d; color:#e9e4d6; }
+      .pv-law .pv-rule{ display:flex; align-items:center; gap:.8rem; margin-top:1.15rem; color:#c9a24b; font-size:.8rem; }
+      .pv-law .pv-rule::before, .pv-law .pv-rule::after{ content:""; width:64px; height:1px; background:#c9a24b; opacity:.6; }
+      .pv-law .pv-chips{ justify-content:center; }
+      .pv-law .pv-chips span{ border:1px solid rgba(201,162,75,.45); color:#d8c491; border-radius:2px; }
+      .pv-paws .pv-hero{ background:#e9f5f6; color:#173f3a; font-family:"Nunito Sans",sans-serif; }
+      .pv-paws .pv-kicker{ color:#e2603f; }
+      .pv-paws .pv-title{ font-family:"Fredoka",sans-serif; font-weight:600; font-size:clamp(2rem,6.5vw,3.1rem); color:#0f6a5f; line-height:1.06; }
+      .pv-paws .pv-title em{ font-style:normal; color:#e2603f; }
+      .pv-paws .pv-sub{ color:#49706a; }
+      .pv-paws .pv-btn{ background:#0f6a5f; color:#fff; border-radius:999px; }
+      .pv-paws .pv-btn.ghost{ background:#ffb03a; border:none; color:#3a2403; }
+      .pv-paws .pv-chips span{ background:#fff; border:1px solid #bfe0dd; color:#0f6a5f; border-radius:999px; }
+      .pv-ink .pv-hero{ background:#0a0a0a; color:#ece7dd; font-family:"Barlow",sans-serif; }
+      .pv-ink .pv-kicker{ color:#c22e1f; }
+      .pv-ink .pv-title{ font-family:"Pirata One",serif; font-weight:400; font-size:clamp(2.4rem,7.5vw,3.6rem); letter-spacing:.01em; }
+      .pv-ink .pv-title em{ font-style:normal; color:#c22e1f; }
+      .pv-ink .pv-sub{ color:#a49c8d; }
+      .pv-ink .pv-btn{ background:#ece7dd; color:#0a0a0a; border-radius:0; letter-spacing:.12em; text-transform:uppercase; font-size:.78rem; }
+      .pv-ink .pv-btn.ghost{ background:transparent; border:1px solid #c22e1f; color:#e8b4ac; }
+      .pv-ink .pv-chips span{ border:1px solid #333028; color:#a49c8d; border-radius:0; letter-spacing:.1em; text-transform:uppercase; font-size:.64rem; }
+      .pv-bakery .pv-hero{ background:#fdf3d3; color:#4a2f14; font-family:"Nunito Sans",sans-serif; }
+      .pv-bakery .pv-script{ font-family:"Caveat",cursive; font-weight:700; font-size:clamp(1.7rem,5.5vw,2.3rem); color:#b96a1b; line-height:1; }
+      .pv-bakery .pv-kicker{ color:#b96a1b; margin-top:.45rem; }
+      .pv-bakery .pv-title{ font-family:"Cormorant Garamond",serif; font-weight:700; font-size:clamp(1.95rem,6.2vw,3rem); }
+      .pv-bakery .pv-sub{ color:#7d5f3a; }
+      .pv-bakery .pv-btn{ background:#b96a1b; color:#fff8ea; border-radius:999px; }
+      .pv-bakery .pv-btn.ghost{ background:transparent; border:1.5px dashed #b96a1b; color:#8a5410; }
+      .pv-bakery .pv-chips span{ background:#fbe9bd; color:#8a5410; border-radius:999px; }
+      .pv-lawn .pv-hero{ background:linear-gradient(170deg,#265032,#17331f 75%); color:#f2efdf; font-family:"Barlow",sans-serif; }
+      .pv-lawn .pv-kicker{ color:#d9b45b; }
+      .pv-lawn .pv-title{ font-family:"Barlow Condensed",sans-serif; font-weight:700; text-transform:uppercase; font-size:clamp(2rem,6.5vw,3.1rem); }
+      .pv-lawn .pv-title em{ font-style:normal; color:#a8cf8f; }
+      .pv-lawn .pv-sub{ color:#c4d2bd; }
+      .pv-lawn .pv-btn{ background:#d9b45b; color:#17331f; }
+      .pv-lawn .pv-btn.ghost{ background:transparent; border:1px solid #7d9a72; color:#e6efdc; }
+      .pv-lawn .pv-chips span{ background:rgba(255,255,255,.06); border:1px solid rgba(168,207,143,.4); color:#d7e5cd; }
+      .pv-salon .pv-hero{ background:linear-gradient(155deg,#4a2545,#2e1830 75%); color:#f6e9f0; font-family:"Jost",sans-serif; }
+      .pv-salon .pv-kicker{ color:#e3a8c0; }
+      .pv-salon .pv-title{ font-family:"Cormorant Garamond",serif; font-weight:600; font-style:italic; font-size:clamp(2rem,6.5vw,3.1rem); }
+      .pv-salon .pv-title em{ color:#e3a8c0; }
+      .pv-salon .pv-sub{ color:#d3b8c8; }
+      .pv-salon .pv-btn{ background:#e3a8c0; color:#2e1830; border-radius:999px; }
+      .pv-salon .pv-btn.ghost{ background:transparent; border:1px solid #8a6a86; color:#ecd7e4; }
+      .pv-salon .pv-chips span{ border:1px solid rgba(227,168,192,.4); color:#ecc9da; }
+      .pv-brew .pv-hero{ background:linear-gradient(160deg,#2b1a10,#1a0f08 75%); color:#f3e3cb; font-family:"Barlow",sans-serif; }
+      .pv-brew .pv-top{ display:flex; justify-content:space-between; align-items:flex-start; gap:1rem; }
+      .pv-brew .pv-badge{ flex:none; width:74px; height:74px; border-radius:50%; border:2px solid #c47b3a; color:#e8a45c; display:flex; align-items:center; justify-content:center; text-align:center; font-family:"IBM Plex Mono",monospace; font-size:.56rem; letter-spacing:.12em; text-transform:uppercase; padding:.4rem; transform:rotate(8deg); }
+      .pv-brew .pv-kicker{ color:#e8a45c; }
+      .pv-brew .pv-title{ font-family:"Barlow Condensed",sans-serif; font-weight:700; text-transform:uppercase; font-size:clamp(2rem,6.5vw,3.1rem); }
+      .pv-brew .pv-title em{ font-style:normal; color:#e8a45c; }
+      .pv-brew .pv-sub{ color:#c9ab84; }
+      .pv-brew .pv-btn{ background:#c47b3a; color:#1a0f08; }
+      .pv-brew .pv-btn.ghost{ background:transparent; border:1px solid #6d4c2a; color:#e8cba0; }
+      .pv-brew .pv-chips span{ border:1px solid rgba(196,123,58,.45); color:#e0bd8d; }
       /* Controls */
       .show-controls{ display:flex; align-items:center; gap:.8rem; margin-top:1.1rem; flex-wrap:wrap; }
       .show-arrow{
@@ -728,190 +736,190 @@
     <section class="block tint" id="showcase">
       <div class="wrap">
         <div class="sec-head rv">
-          <div class="k">The range</div>
-          <h2>Every business gets its own design — no templates</h2>
-          <p>Auto shops, barbers, salons, tire shops — scroll through the range. Each site below was designed from scratch around that business: its colors, its customers, its personality. If two of these looked alike, we’d have failed.</p>
+          <div class="k">Example designs</div>
+          <h2>Example designs — every business gets its own look</h2>
+          <p>These are example designs — fictional businesses, invented to show the range of styles we build. A coffee shop doesn’t get a roofing company’s website, and a tattoo studio doesn’t get a law office’s: every sTREZless site is designed from scratch around the business it belongs to. For our real work, see BJ’s Auto Repair above — our featured client build.</p>
         </div>
         <div class="show-shell rv">
           <div class="show-frame">
-            <div class="show-viewport" id="showViewport" aria-roledescription="carousel" aria-label="Showcase of websites designed by sTREZless">
+            <div class="show-viewport" id="showViewport" aria-roledescription="carousel" aria-label="Carousel of example website designs by sTREZless">
               <div class="show-track" id="showTrack">
 
-                <article class="show-slide" aria-label="1 of 12: BJ's Auto Repair">
-                  <div class="pv pv-bj">
-                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">bjs-auto-repair — Gallatin, TN</span><span class="pv-concept">Concept preview</span></div>
+                <article class="show-slide" aria-label="Example 1 of 12: Ember and Oak Coffee Co. — coffee shop example design">
+                  <div class="pv pv-coffee">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">emberandoak.example — coffee shop</span><span class="pv-concept">Example design</span></div>
                     <div class="pv-hero">
-                      <div class="pv-kicker">Auto Repair · Gallatin, TN · Since 2007</div>
-                      <div class="pv-title">Repaired right. The first time. Every time.</div>
-                      <p class="pv-sub">Full-service auto repair with online scheduling and estimates — navy, signal red and chrome, set in condensed caps.</p>
-                      <div class="pv-ctas"><span class="pv-btn">Schedule service</span><span class="pv-btn ghost">Get an estimate</span></div>
-                      <div class="pv-chips"><span>Brakes</span><span>Diagnostics</span><span>Diesel</span><span>Tires</span></div>
+                      <div class="pv-kicker">Coffee Shop · Roastery · Example</div>
+                      <div class="pv-title">Slow mornings, <em>serious coffee.</em></div>
+                      <p class="pv-sub">A neighborhood coffee shop design — warm cream and roast brown, centered serif headlines, and the menu right up front where regulars look for it.</p>
+                      <div class="pv-menu" aria-hidden="true"><span>Espresso <b>$3.50</b></span><span>Cortado <b>$4.25</b></span><span>Cold brew <b>$4.75</b></span></div>
+                      <div class="pv-ctas"><span class="pv-btn">See the menu</span><span class="pv-btn ghost">Order ahead</span></div>
+                      <div class="pv-chips"><span>Single origin</span><span>Fresh pastries</span><span>Open 6a–6p</span></div>
                     </div>
                   </div>
-                  <div class="show-slide-foot"><b>BJ’s Auto Repair — Gallatin, TN</b><span>Design system: deep navy &amp; red, Barlow Condensed headlines. Our first client — the flagship the standard was built on.</span></div>
+                  <div class="show-slide-foot"><b>Ember &amp; Oak Coffee Co. — example design</b><span>Fictional coffee shop. Design system: cream &amp; roast brown, Cormorant serif, centered layout with a front-and-center menu strip.</span></div>
                 </article>
 
-                <article class="show-slide" aria-label="2 of 12: Good Ole Boys Offroad">
-                  <div class="pv pv-gob">
-                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">good-ole-boys-offroad — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
+                <article class="show-slide" aria-label="Example 2 of 12: Velvet Thread Boutique — clothing boutique example design">
+                  <div class="pv pv-boutique">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">velvetthread.example — boutique</span><span class="pv-concept">Example design</span></div>
                     <div class="pv-hero">
-                      <div class="pv-kicker">Offroad · Retail · Fabrication · Lafayette, TN</div>
-                      <div class="pv-title">Built for the <em>backroads.</em></div>
-                      <p class="pv-sub">Lifts, fabrication and powder coating for trucks and UTVs — cream, pine green and rust, like a trailhead sign.</p>
-                      <div class="pv-ctas"><span class="pv-btn">Shop the build</span><span class="pv-btn ghost">See services</span></div>
-                      <div class="pv-chips"><span>Lift kits</span><span>Fabrication</span><span>Powder coating</span><span>UTV service</span></div>
+                      <div class="pv-kicker">Clothing Boutique · Example</div>
+                      <div class="pv-title">New pieces, every Friday at ten.</div>
+                      <p class="pv-sub">A boutique design that whispers instead of shouting — ivory space, hairline rules, letterspaced labels, and room for the clothes to do the talking.</p>
+                      <div class="pv-rule" aria-hidden="true"></div>
+                      <div class="pv-ctas"><span class="pv-btn">Shop new arrivals</span><span class="pv-btn ghost">Book a fitting</span></div>
+                      <div class="pv-chips"><span>New arrivals</span><span>Denim</span><span>Occasion wear</span></div>
                     </div>
                   </div>
-                  <div class="show-slide-foot"><b>Good Ole Boys Offroad — Lafayette, TN</b><span>Design system: cream &amp; pine with rust accents. Same industry as BJ’s — completely different country.</span></div>
+                  <div class="show-slide-foot"><b>Velvet Thread Boutique — example design</b><span>Fictional boutique. Design system: ivory &amp; charcoal with antique gold, Playfair Display italics, quiet editorial layout.</span></div>
                 </article>
 
-                <article class="show-slide" aria-label="3 of 12: Jays Auto Repair">
-                  <div class="pv pv-jays">
-                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">jays-auto-repair — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
+                <article class="show-slide" aria-label="Example 3 of 12: IronPeak Roofing — roofing company example design">
+                  <div class="pv pv-roof">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">ironpeakroofing.example — roofing</span><span class="pv-concept">Example design</span></div>
                     <div class="pv-hero">
-                      <div class="pv-kicker">Auto Repair · Lafayette, TN</div>
-                      <div class="pv-title">Best price in town. <em>Work done right.</em></div>
-                      <p class="pv-sub">Straight-talking repair with the price promise up front — deep plum, electric purple and bold yellow.</p>
-                      <div class="pv-ctas"><span class="pv-btn">Call the shop</span><span class="pv-btn ghost">Request a quote</span></div>
-                      <div class="pv-chips"><span>Engine work</span><span>Brakes</span><span>Timing</span><span>Diagnostics</span></div>
+                      <div class="pv-kicker">Roofing Company · Example</div>
+                      <div class="pv-title">A roof over it. <em>A name behind it.</em></div>
+                      <p class="pv-sub">A roofing design built like a work truck — slate steel, safety orange, and the free-inspection button impossible to miss after a storm rolls through.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Free roof inspection</span><span class="pv-btn ghost">Storm damage?</span></div>
+                      <div class="pv-chips"><span>Replacements</span><span>Repairs</span><span>Metal roofing</span><span>Gutters</span></div>
                     </div>
                   </div>
-                  <div class="show-slide-foot"><b>Jays Auto Repair — Lafayette, TN</b><span>Design system: plum &amp; purple with italic condensed headlines. Loud, fast and price-first — just like the shop.</span></div>
+                  <div class="show-slide-foot"><b>IronPeak Roofing — example design</b><span>Fictional roofing company. Design system: slate &amp; safety orange, Oswald headlines, hard-edged industrial layout.</span></div>
                 </article>
 
-                <article class="show-slide" aria-label="4 of 12: Russell Auto Service">
-                  <div class="pv pv-russell">
-                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">russell-auto-service — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
+                <article class="show-slide" aria-label="Example 4 of 12: PulseForm Studio — fitness studio example design">
+                  <div class="pv pv-fit">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">pulseform.example — fitness studio</span><span class="pv-concept">Example design</span></div>
                     <div class="pv-hero">
-                      <div class="pv-kicker">Auto Service · Hwy 52 · Lafayette, TN</div>
-                      <div class="pv-title">Fixed right. Priced fair. <em>Right here in Lafayette.</em></div>
-                      <p class="pv-sub">A dark, technical look with service-blue highlights — built for a shop that leads with diagnostics and honesty.</p>
-                      <div class="pv-ctas"><span class="pv-btn">Book a repair</span><span class="pv-btn ghost">View services</span></div>
-                      <div class="pv-chips"><span>Diagnostics</span><span>A/C service</span><span>Brakes</span><span>Maintenance</span></div>
+                      <div class="pv-kicker">Fitness Studio · Example</div>
+                      <div class="pv-title">Strong looks <em>good on you.</em></div>
+                      <p class="pv-sub">A fitness studio design with the energy turned all the way up — black panels, volt-lime type, class times and a first-week-free offer front and center.</p>
+                      <div class="pv-ctas"><span class="pv-btn">First week free</span><span class="pv-btn ghost">Class schedule</span></div>
+                      <div class="pv-chips"><span>Strength</span><span>HIIT</span><span>Mobility</span><span>5:30a–8p</span></div>
                     </div>
                   </div>
-                  <div class="show-slide-foot"><b>Russell Auto Service — Lafayette, TN</b><span>Design system: near-black panels, service blue &amp; amber. A fourth auto shop — a fourth identity.</span></div>
+                  <div class="show-slide-foot"><b>PulseForm Studio — example design</b><span>Fictional fitness studio. Design system: black &amp; volt lime, heavy italic Archivo, high-contrast athletic layout.</span></div>
                 </article>
 
-                <article class="show-slide" aria-label="5 of 12: Pelico's Tire Shop">
-                  <div class="pv pv-pelico">
-                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">pelicos-tire-shop — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
+                <article class="show-slide" aria-label="Example 5 of 12: Rolling Ember — food truck example design">
+                  <div class="pv pv-truck">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">rollingember.example — food truck</span><span class="pv-concept">Example design</span></div>
                     <div class="pv-hero">
-                      <div class="pv-kicker">Tire Shop · Lafayette, TN</div>
-                      <div class="pv-title">Tires for <em>every budget.</em></div>
-                      <p class="pv-sub">New and used tires, oil changes and brakes — asphalt black, racing red and gold, priced for real life.</p>
-                      <div class="pv-ctas"><span class="pv-btn">Find my tires</span><span class="pv-btn ghost">Call for sizes</span></div>
-                      <div class="pv-chips"><span>New tires</span><span>Used tires</span><span>Oil changes</span><span>Brakes</span></div>
+                      <div class="pv-script">Rolling Ember</div>
+                      <div class="pv-kicker">BBQ Food Truck · Example</div>
+                      <div class="pv-title">Follow the smoke.</div>
+                      <p class="pv-sub">A food truck design that answers the only two questions that matter — where are you today, and what’s on the board — in big fairground type.</p>
+                      <div class="pv-ticket" aria-hidden="true">TODAY: <b>Farmers market, 11–3</b> · Brisket plate <b>$14</b> · Until sold out</div>
+                      <div class="pv-ctas"><span class="pv-btn">Today’s location</span><span class="pv-btn ghost">Book the truck</span></div>
+                      <div class="pv-chips"><span>Brisket</span><span>Ribs</span><span>Catering</span></div>
                     </div>
                   </div>
-                  <div class="show-slide-foot"><b>Pelico’s Tire Shop — Lafayette, TN</b><span>Design system: asphalt &amp; racing red with gold. A tire shop that looks like speed, not like a repair shop.</span></div>
+                  <div class="show-slide-foot"><b>Rolling Ember BBQ — example design</b><span>Fictional food truck. Design system: ember red &amp; fairground yellow, Bebas headlines with a script wordmark, ticket-stub location board.</span></div>
                 </article>
 
-                <article class="show-slide" aria-label="6 of 12: Escondido Auto Clinic">
-                  <div class="pv pv-escondido">
-                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">escondido-auto-clinic — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
+                <article class="show-slide" aria-label="Example 6 of 12: Hartwell and Rowe — law office example design">
+                  <div class="pv pv-law">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">hartwellrowe.example — law office</span><span class="pv-concept">Example design</span></div>
                     <div class="pv-hero">
-                      <div style="display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap">
-                        <div class="pv-kicker">Auto Clinic · Lafayette, TN</div>
-                        <span class="pv-lang"><b>EN</b><span>ES</span></span>
+                      <div class="pv-kicker">Law Office · Example</div>
+                      <div class="pv-title">Counsel you can pronounce. Results you can measure.</div>
+                      <p class="pv-sub">A law office design with nothing loud about it — deep navy, restrained gold, engraved serif type, and a consultation request that takes thirty seconds.</p>
+                      <div class="pv-rule" aria-hidden="true">§</div>
+                      <div class="pv-ctas"><span class="pv-btn">Request a consultation</span><span class="pv-btn ghost">Practice areas</span></div>
+                      <div class="pv-chips"><span>Family law</span><span>Estates</span><span>Business</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>Hartwell &amp; Rowe — example design</b><span>Fictional law office. Design system: navy &amp; gold, Cinzel engraved type, centered formal layout with a divider rule.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="Example 7 of 12: Paws and Suds — pet groomer example design">
+                  <div class="pv pv-paws">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">pawsandsuds.example — pet grooming</span><span class="pv-concept">Example design</span></div>
+                    <div class="pv-hero">
+                      <div class="pv-kicker">Pet Groomer · Example</div>
+                      <div class="pv-title">Baths, cuts &amp; <em>very good dogs.</em></div>
+                      <p class="pv-sub">A pet grooming design that feels like the shop does — soft aqua, friendly rounded type, prices by size, and booking that takes less time than a belly rub.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Book a groom</span><span class="pv-btn ghost">Prices by size</span></div>
+                      <div class="pv-chips"><span>Bath &amp; cut</span><span>Nail trims</span><span>De-shedding</span><span>Puppy first groom</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>Paws &amp; Suds Grooming — example design</b><span>Fictional pet groomer. Design system: aqua &amp; coral, Fredoka rounded headlines, soft pill-shaped everything.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="Example 8 of 12: Blackline Ink — tattoo studio example design">
+                  <div class="pv pv-ink">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">blacklineink.example — tattoo studio</span><span class="pv-concept">Example design</span></div>
+                    <div class="pv-hero">
+                      <div class="pv-kicker">Tattoo Studio · By Appointment · Example</div>
+                      <div class="pv-title">Wear it <em>forever.</em></div>
+                      <p class="pv-sub">A tattoo studio design as unapologetic as the work — near-black panels, bone-white blackletter type, artist portfolios first and a deposit-based booking flow.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Book a consultation</span><span class="pv-btn ghost">Artist portfolios</span></div>
+                      <div class="pv-chips"><span>Blackwork</span><span>Fine line</span><span>Traditional</span><span>Cover-ups</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>Blackline Ink — example design</b><span>Fictional tattoo studio. Design system: black &amp; bone with a single red accent, blackletter display type, stark square-edged layout.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="Example 9 of 12: The Golden Crumb — bakery example design">
+                  <div class="pv pv-bakery">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">goldencrumb.example — bakery</span><span class="pv-concept">Example design</span></div>
+                    <div class="pv-hero">
+                      <div class="pv-script">The Golden Crumb</div>
+                      <div class="pv-kicker">Bakery · Example</div>
+                      <div class="pv-title">Out of the oven by seven, gone by noon.</div>
+                      <p class="pv-sub">A bakery design that smells like butter through the screen — warm cream, handwritten notes, the daily bake list, and custom cake orders made simple.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Today’s bake list</span><span class="pv-btn ghost">Order a custom cake</span></div>
+                      <div class="pv-chips"><span>Sourdough</span><span>Custom cakes</span><span>Wedding orders</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>The Golden Crumb — example design</b><span>Fictional bakery. Design system: butter cream &amp; toasted brown, handwritten script with serif headlines, dashed-border order buttons.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="Example 10 of 12: Verdant Edge — landscaping company example design">
+                  <div class="pv pv-lawn">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">verdantedge.example — landscaping</span><span class="pv-concept">Example design</span></div>
+                    <div class="pv-hero">
+                      <div class="pv-kicker">Landscaping Company · Example</div>
+                      <div class="pv-title">Your yard, <em>the best on the street.</em></div>
+                      <p class="pv-sub">A landscaping design rooted in deep green and harvest gold — seasonal service plans, before-and-after galleries, and a free yard-walk estimate.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Free yard-walk estimate</span><span class="pv-btn ghost">Seasonal plans</span></div>
+                      <div class="pv-chips"><span>Mowing plans</span><span>Hardscapes</span><span>Cleanups</span><span>Irrigation</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>Verdant Edge Landscaping — example design</b><span>Fictional landscaping company. Design system: deep green &amp; harvest gold, condensed headlines, grounded full-bleed layout.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="Example 11 of 12: Maison Lumiere — salon example design">
+                  <div class="pv pv-salon">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">maisonlumiere.example — salon</span><span class="pv-concept">Example design</span></div>
+                    <div class="pv-hero">
+                      <div class="pv-kicker">Hair Salon · Example</div>
+                      <div class="pv-title">Leave lighter than <em>you came in.</em></div>
+                      <p class="pv-sub">A salon design in dusk plum and rose — italic serif headlines, stylist-first booking, and a service menu laid out like an editorial spread.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Book your stylist</span><span class="pv-btn ghost">Service menu</span></div>
+                      <div class="pv-chips"><span>Balayage</span><span>Precision cuts</span><span>Extensions</span><span>Bridal</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>Maison Lumière Salon — example design</b><span>Fictional salon. Design system: dusk plum &amp; rose, italic Cormorant headlines, soft rounded booking buttons.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="Example 12 of 12: Copper Still Soda Co. — drink brand example design">
+                  <div class="pv pv-brew">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">copperstill.example — craft soda brand</span><span class="pv-concept">Example design</span></div>
+                    <div class="pv-hero">
+                      <div class="pv-top">
+                        <div class="pv-kicker">Craft Soda Brand · Example</div>
+                        <span class="pv-badge" aria-hidden="true">Small batch · No. 04</span>
                       </div>
-                      <div class="pv-title">Computerized Diagnostics, Done Right</div>
-                      <p class="pv-sub">Electrical diagnostics, A/C and heating — steel-blue siding and hand-painted wine lettering off the shop’s own sign, with a full English / Spanish toggle.</p>
-                      <div class="pv-ctas"><span class="pv-btn">Book diagnostics</span><span class="pv-btn ghost">Llamar ahora</span></div>
-                      <div class="pv-chips"><span>Electrical</span><span>A/C &amp; heat</span><span>Diagnostics</span><span>EN / ES</span></div>
+                      <div class="pv-title">Bottled bold. <em>Sipped slow.</em></div>
+                      <p class="pv-sub">A food &amp; drink brand design in dark copper and amber — part product story, part stockist list, with a rotating seasonal flavor front and center.</p>
+                      <div class="pv-ctas"><span class="pv-btn">This season’s flavor</span><span class="pv-btn ghost">Find it near you</span></div>
+                      <div class="pv-chips"><span>Root beer</span><span>Ginger fizz</span><span>Seasonal small batch</span></div>
                     </div>
                   </div>
-                  <div class="show-slide-foot"><b>Escondido Auto Clinic — Lafayette, TN</b><span>Design system: steel blue &amp; wine, Cinzel serif headlines — plus a working EN/ES toggle for the customers the shop actually serves.</span></div>
-                </article>
-
-                <article class="show-slide" aria-label="7 of 12: Twisted Sisters Hair and Nail Salon">
-                  <div class="pv pv-twisted">
-                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">twisted-sisters — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
-                    <div class="pv-hero">
-                      <div class="pv-script">Twisted Sisters</div>
-                      <div class="pv-kicker" style="margin-top:.5rem">Hair &amp; Nail Salon · Lafayette, TN</div>
-                      <div class="pv-title">Good hair days start in Lafayette.</div>
-                      <p class="pv-sub">Pick your stylist first, then your service — deep plum, wine and rose-gold with a braided-strand feel.</p>
-                      <div class="pv-ctas"><span class="pv-btn">Book your stylist</span><span class="pv-btn ghost">See services</span></div>
-                      <div class="pv-chips"><span>Color</span><span>Cuts</span><span>Nails</span><span>Waxing</span></div>
-                    </div>
-                  </div>
-                  <div class="show-slide-foot"><b>Twisted Sisters Hair &amp; Nail Salon — Lafayette, TN</b><span>Design system: plum &amp; wine, script wordmark, serif headlines. Booking built the way the salon actually books — stylist first.</span></div>
-                </article>
-
-                <article class="show-slide" aria-label="8 of 12: K Beauty Studio">
-                  <div class="pv pv-kbeauty">
-                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">k-beauty-studio — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
-                    <div class="pv-hero">
-                      <div class="pv-kicker">Beauty Studio · Lafayette, TN</div>
-                      <div class="pv-title">Good hair days, made in Lafayette.</div>
-                      <p class="pv-sub">Natural color and low-maintenance blonde — soft porcelain, rose and champagne with arch-framed imagery.</p>
-                      <div class="pv-ctas"><span class="pv-btn">Book a chair</span><span class="pv-btn ghost">Call the studio</span></div>
-                      <div class="pv-chips"><span>Natural color</span><span>Blonding</span><span>Cuts</span><span>Styling</span></div>
-                    </div>
-                  </div>
-                  <div class="show-slide-foot"><b>K Beauty Studio — Lafayette, TN</b><span>Design system: porcelain &amp; rose with arch frames. Same town, same trade as Twisted Sisters — a deliberately different mood.</span></div>
-                </article>
-
-                <article class="show-slide" aria-label="9 of 12: Kirby's Barber Shop">
-                  <div class="pv pv-kirby">
-                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">kirbys-barber-shop — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
-                    <div class="pv-hero">
-                      <div class="pv-script">Kirby’s</div>
-                      <div class="pv-kicker" style="margin-top:.45rem">Barber Shop · Lafayette, Tennessee</div>
-                      <div class="pv-title">A real barber shop, priced off the board.</div>
-                      <div class="pv-board" aria-label="Prices from the board inside the shop"><span>Regular cut <b>$9</b></span><span>Cut &amp; shampoo <b>$15</b></span><span>Shave <b>$12</b></span><span>Tonic <b>$5</b></span></div>
-                      <div class="pv-ctas"><span class="pv-btn">Book a chair</span><span class="pv-btn ghost">Get directions</span></div>
-                      <div class="pv-chips"><span>Walk-ins</span><span>Tue–Fri 8–5</span><span>Sat 7–12</span></div>
-                    </div>
-                  </div>
-                  <div class="show-slide-foot"><b>Kirby’s Barber Shop — Lafayette, TN</b><span>Design system: walnut paneling, honey tan &amp; price-board red — with the real prices photographed off the board inside the shop.</span></div>
-                </article>
-
-                <article class="show-slide" aria-label="10 of 12: Corner Barbershop">
-                  <div class="pv pv-corner">
-                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">corner-barbershop — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
-                    <div class="pv-hero">
-                      <div class="pv-pole" aria-hidden="true"></div>
-                      <div class="pv-kicker">Barbershop · Scottsville Rd · Lafayette, TN</div>
-                      <div class="pv-title">Walk in. <em>Walk out sharp.</em></div>
-                      <p class="pv-sub">Haircuts and shaves on the corner — warm black, oxblood and brass off the classic chair-and-pole trade.</p>
-                      <div class="pv-ctas"><span class="pv-btn">Book a cut</span><span class="pv-btn ghost">Walk-ins welcome</span></div>
-                      <div class="pv-chips"><span>Haircuts</span><span>Shaves</span><span>Mon–Fri 8–8</span></div>
-                    </div>
-                  </div>
-                  <div class="show-slide-foot"><b>Corner Barbershop — Lafayette, TN</b><span>Design system: oxblood, brass &amp; barber-pole stripe, Bebas headlines. Two barbershops in one town — zero resemblance.</span></div>
-                </article>
-
-                <article class="show-slide" aria-label="11 of 12: Studio Bloom">
-                  <div class="pv pv-bloom">
-                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">studio-bloom — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
-                    <div class="pv-hero">
-                      <div class="pv-kicker">Salon · Hair, Lashes &amp; Nails · Lafayette, TN</div>
-                      <div class="pv-title">Come in stressed. Leave in <em>full bloom.</em></div>
-                      <p class="pv-sub">Balayage, Brazilian Blowouts, lashes and nails — deep plum and rose petal with an editorial, numbered-row menu.</p>
-                      <div class="pv-ctas"><span class="pv-btn">Book an appointment</span><span class="pv-btn ghost">Browse services</span></div>
-                      <div class="pv-chips"><span>Balayage</span><span>Blowouts</span><span>Lashes</span><span>Nails</span><span>Tanning</span></div>
-                    </div>
-                  </div>
-                  <div class="show-slide-foot"><b>Studio Bloom — Lafayette, TN</b><span>Design system: plum &amp; rose petal with sage. A third salon system in the same town — editorial where the others are romantic or minimal.</span></div>
-                </article>
-
-                <article class="show-slide" aria-label="12 of 12: Tennessee Tire and Auto Clinic">
-                  <div class="pv pv-tn">
-                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">tennessee-tire-auto — Gallatin, TN</span><span class="pv-concept">Concept preview</span></div>
-                    <div class="pv-hero">
-                      <div style="display:flex; justify-content:space-between; align-items:baseline; gap:1rem; flex-wrap:wrap">
-                        <div class="pv-kicker">Tire &amp; Auto Clinic · Gallatin, TN · Since 1984</div>
-                        <span class="pv-hand">family owned!</span>
-                      </div>
-                      <div class="pv-title">One stop for tires, wheels &amp; <em>everything under the hood.</em></div>
-                      <p class="pv-sub">Tires, wheels, full repair and towing — warm cream, teal and sunshine yellow with rounded, friendly type.</p>
-                      <div class="pv-ctas"><span class="pv-btn">Shop tires</span><span class="pv-btn ghost">Call the shop</span></div>
-                      <div class="pv-chips"><span>Tires</span><span>Wheels</span><span>Repair</span><span>Towing</span></div>
-                    </div>
-                  </div>
-                  <div class="show-slide-foot"><b>Tennessee Tire &amp; Auto Clinic — Gallatin, TN</b><span>Design system: cream, teal &amp; sun yellow, Fredoka headlines with a handwritten note. Forty years in business, designed like it.</span></div>
+                  <div class="show-slide-foot"><b>Copper Still Soda Co. — example design</b><span>Fictional drink brand. Design system: dark copper &amp; amber, condensed headlines, stamped batch badge in the corner.</span></div>
                 </article>
 
               </div>
@@ -924,7 +932,7 @@
             <span class="show-count" id="showCount" aria-live="polite">1 / 12</span>
             <button class="show-pause" id="showPause" type="button" aria-pressed="false">Pause</button>
           </div>
-          <p class="show-note">These are <b>concept previews built for local businesses</b> — each one a real design, made for that business alone. Yours would start from your business, not from any of these.</p>
+          <p class="show-note">Every business above is <b>fictional — these are example designs</b> showing the range of styles, not a client list. Our featured real client build is <b>BJ’s Auto Repair</b>, in the proof section above. Yours would be designed from scratch around your business.</p>
         </div>
       </div>
     </section>
