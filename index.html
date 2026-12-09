@@ -10,6 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,600&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Bebas+Neue&family=Caveat:wght@600;700&family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Fredoka:wght@500;600;700&family=Jost:ital,wght@0,400;0,500;0,600;1,400&family=Nunito+Sans:wght@400;600;700;800&family=Oswald:wght@500;600;700&family=Pinyon+Script&family=Yellowtail&display=swap" rel="stylesheet" />
     <style>
       button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2.25rem; }
       * { box-sizing: border-box; }
@@ -560,6 +561,370 @@
             </div>
             <a class="btn btn-deep case-visit" href="https://muse.ai/s/bj-s-auto-repair-gallatin-yz6xnaj8lxyxnxs/yJS0ndVd4j9coTmxwoLw1n-X1hi4ZUeWccnD2olel4E" target="_blank" rel="noopener">Visit BJ’s live site →</a>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <style>
+      /* ---------- Showcase carousel ---------- */
+      .show-shell{ max-width:880px; margin-inline:auto; }
+      .show-frame{
+        background:var(--deep); border-radius:var(--r-lg); padding:clamp(.7rem,2vw,1.1rem);
+        box-shadow:var(--shadow); border:1px solid var(--line-strong);
+      }
+      .show-viewport{ overflow:hidden; border-radius:12px; touch-action:pan-y; }
+      .show-track{ display:flex; transition:transform .55s cubic-bezier(.22,.8,.28,1); }
+      @media (prefers-reduced-motion: reduce){ .show-track{ transition:none; } }
+      .show-slide{ flex:0 0 100%; min-width:0; background:var(--surface); }
+      .pv-bar{
+        display:flex; align-items:center; gap:.4rem; padding:.55rem .85rem;
+        background:#131c26; color:#8fb3ad; font-family:"IBM Plex Mono",monospace; font-size:.68rem; letter-spacing:.04em;
+      }
+      .pv-bar i{ width:9px; height:9px; border-radius:50%; background:#33465c; flex:none; }
+      .pv-bar i:first-child{ background:var(--coral); } .pv-bar i:nth-child(2){ background:var(--amber); } .pv-bar i:nth-child(3){ background:var(--aqua); }
+      .pv-bar .pv-url{ margin-left:.45rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+      .pv-bar .pv-concept{ margin-left:auto; flex:none; color:#04241f; background:var(--aqua); font-weight:600; border-radius:999px; padding:.18rem .55rem; font-size:.6rem; letter-spacing:.1em; text-transform:uppercase; }
+      .pv-hero{ padding:clamp(1.4rem,4.5vw,2.4rem) clamp(1.1rem,4vw,2.2rem) clamp(1.3rem,4vw,2rem); min-height:308px; display:flex; flex-direction:column; }
+      @media (max-width:520px){ .pv-hero{ min-height:336px; } }
+      .pv-kicker{ font-size:.68rem; font-weight:700; letter-spacing:.18em; text-transform:uppercase; }
+      .pv-title{ margin:.55rem 0 .6rem; line-height:1.02; letter-spacing:-.01em; }
+      .pv-sub{ font-size:.95rem; line-height:1.5; max-width:30rem; }
+      .pv-ctas{ display:flex; gap:.55rem; flex-wrap:wrap; margin-top:1.15rem; }
+      .pv-btn{ display:inline-flex; align-items:center; min-height:40px; padding:.5rem 1rem; border-radius:999px; font-size:.85rem; font-weight:700; }
+      .pv-chips{ display:flex; gap:.45rem; flex-wrap:wrap; margin-top:auto; padding-top:1.2rem; }
+      .pv-chips span{ font-size:.72rem; font-weight:600; letter-spacing:.05em; padding:.35rem .65rem; border-radius:999px; }
+      .show-slide-foot{ padding:1rem 1.15rem 1.15rem; border-top:1px solid var(--line); background:var(--surface); }
+      .show-slide-foot b{ display:block; font-size:1.02rem; font-weight:800; }
+      .show-slide-foot span{ display:block; font-size:.88rem; color:var(--ink-2); margin-top:.2rem; line-height:1.45; }
+      /* Per-site preview systems — each slide wears that business's own locked palette & type */
+      .pv-bj .pv-hero{ background:linear-gradient(150deg,#12315e,#0a1931 55%,#3d0a12); color:#eef2f8; font-family:"Barlow",sans-serif; }
+      .pv-bj .pv-kicker{ color:#f0343f; font-family:"Barlow Condensed",sans-serif; font-size:.85rem; }
+      .pv-bj .pv-title{ font-family:"Barlow Condensed",sans-serif; font-weight:700; text-transform:uppercase; font-size:clamp(2rem,6.5vw,3.1rem); }
+      .pv-bj .pv-sub{ color:#c7ccd4; }
+      .pv-bj .pv-btn{ background:#d9232e; color:#fff; font-family:"Barlow Condensed",sans-serif; text-transform:uppercase; letter-spacing:.06em; font-size:.95rem; }
+      .pv-bj .pv-btn.ghost{ background:transparent; border:1px solid #c7ccd4; color:#eef2f8; }
+      .pv-bj .pv-chips span{ border:1px solid rgba(199,204,212,.4); color:#c7ccd4; }
+      .pv-gob .pv-hero{ background:#f3eee1; color:#20241d; font-family:"Barlow",sans-serif; }
+      .pv-gob .pv-kicker{ color:#c2531b; }
+      .pv-gob .pv-title{ font-family:"Barlow Condensed",sans-serif; font-weight:700; text-transform:uppercase; font-size:clamp(2rem,6.5vw,3.1rem); color:#1d2f22; }
+      .pv-gob .pv-title em{ font-style:normal; color:#c2531b; }
+      .pv-gob .pv-sub{ color:#4c5344; }
+      .pv-gob .pv-btn{ background:#2c4632; color:#f7f2e3; }
+      .pv-gob .pv-btn.ghost{ background:transparent; border:1.5px solid #b98a2f; color:#7c5c14; }
+      .pv-gob .pv-chips span{ background:#efe8d6; border:1px solid #d8cfb6; color:#4c5344; }
+      .pv-jays .pv-hero{ background:linear-gradient(160deg,#241736,#171021 70%); color:#f4f2fa; font-family:"Barlow",sans-serif; }
+      .pv-jays .pv-kicker{ color:#ffc400; }
+      .pv-jays .pv-title{ font-family:"Barlow Condensed",sans-serif; font-weight:700; font-style:italic; text-transform:uppercase; font-size:clamp(2rem,6.5vw,3.1rem); }
+      .pv-jays .pv-title em{ font-style:italic; color:#ffc400; }
+      .pv-jays .pv-sub{ color:#cfc8e4; }
+      .pv-jays .pv-btn{ background:#ffc400; color:#241a00; }
+      .pv-jays .pv-btn.ghost{ background:transparent; border:1px solid #7c3aed; color:#d9ccff; }
+      .pv-jays .pv-chips span{ background:#241736; border:1px solid #3a2d55; color:#cfc8e4; }
+      .pv-russell .pv-hero{ background:#07090c; color:#eef3f8; font-family:"Barlow",sans-serif; }
+      .pv-russell .pv-kicker{ color:#2e9bff; }
+      .pv-russell .pv-title{ font-family:"Barlow Condensed",sans-serif; font-weight:700; text-transform:uppercase; font-size:clamp(1.9rem,6vw,2.9rem); }
+      .pv-russell .pv-title em{ font-style:normal; color:#e8a33d; }
+      .pv-russell .pv-sub{ color:#a9bac9; }
+      .pv-russell .pv-btn{ background:#0b6fd6; color:#fff; }
+      .pv-russell .pv-btn.ghost{ background:transparent; border:1px solid #26313d; color:#eef3f8; }
+      .pv-russell .pv-chips span{ background:#10161d; border:1px solid #26313d; color:#a9bac9; }
+      .pv-pelico .pv-hero{ background:#131518; color:#f4f1ea; font-family:"Barlow",sans-serif; }
+      .pv-pelico .pv-kicker{ color:#f5c542; }
+      .pv-pelico .pv-title{ font-family:"Barlow Condensed",sans-serif; font-weight:700; text-transform:uppercase; font-size:clamp(2rem,6.5vw,3.1rem); }
+      .pv-pelico .pv-title em{ font-style:normal; color:#e02340; }
+      .pv-pelico .pv-sub{ color:#b9bdc2; }
+      .pv-pelico .pv-btn{ background:#c8102e; color:#fff; }
+      .pv-pelico .pv-btn.ghost{ background:transparent; border:1px solid #d9a514; color:#f5c542; }
+      .pv-pelico .pv-chips span{ background:#1d2024; border:1px solid #33373d; color:#d8d5cc; }
+      .pv-escondido .pv-hero{ background:linear-gradient(165deg,#41657e,#2e4c61 60%,#21394a); color:#fdfcf8; font-family:"Archivo",sans-serif; }
+      .pv-escondido .pv-kicker{ color:#f0c987; }
+      .pv-escondido .pv-title{ font-family:"Cinzel",serif; font-weight:700; font-size:clamp(1.65rem,5.4vw,2.5rem); line-height:1.12; }
+      .pv-escondido .pv-sub{ color:#dbe5ec; }
+      .pv-escondido .pv-btn{ background:#7c1f2e; color:#fdfcf8; }
+      .pv-escondido .pv-btn.ghost{ background:rgba(253,252,248,.1); border:1px solid rgba(255,255,255,.45); color:#fdfcf8; }
+      .pv-escondido .pv-chips span{ border:1px solid rgba(255,255,255,.3); color:#e8eef2; }
+      .pv-escondido .pv-lang{ display:inline-flex; border:1px solid rgba(255,255,255,.45); border-radius:999px; overflow:hidden; font-size:.72rem; font-weight:700; letter-spacing:.08em; }
+      .pv-escondido .pv-lang b{ background:#fdfcf8; color:#21394a; padding:.3rem .6rem; }
+      .pv-escondido .pv-lang span{ padding:.3rem .6rem; color:#fdfcf8; }
+      .pv-twisted .pv-hero{ background:linear-gradient(160deg,#43152b,#2c0d1c 75%); color:#f6e3da; font-family:"Jost",sans-serif; }
+      .pv-twisted .pv-kicker{ color:#e0a184; }
+      .pv-twisted .pv-script{ font-family:"Pinyon Script",cursive; font-size:clamp(1.5rem,4.5vw,2rem); color:#e0a184; line-height:1; }
+      .pv-twisted .pv-title{ font-family:"Cormorant Garamond",serif; font-weight:600; font-size:clamp(1.9rem,6vw,2.9rem); }
+      .pv-twisted .pv-sub{ color:#d9bcae; }
+      .pv-twisted .pv-btn{ background:#c98a6b; color:#2c0d1c; }
+      .pv-twisted .pv-btn.ghost{ background:transparent; border:1px solid #c9a24b; color:#e9cf8f; }
+      .pv-twisted .pv-chips span{ border:1px solid rgba(224,161,132,.4); color:#eec9bc; }
+      .pv-kbeauty .pv-hero{ background:#faf5f1; color:#37202e; font-family:"Jost",sans-serif; }
+      .pv-kbeauty .pv-kicker{ color:#ae4e68; }
+      .pv-kbeauty .pv-title{ font-family:"Cormorant Garamond",serif; font-weight:600; font-style:italic; font-size:clamp(1.9rem,6vw,2.9rem); color:#472540; }
+      .pv-kbeauty .pv-sub{ color:#7c5e6d; }
+      .pv-kbeauty .pv-btn{ background:#472540; color:#faedef; border-radius:60% 60% 60% 60% / 130% 130% 90% 90%; }
+      .pv-kbeauty .pv-btn.ghost{ background:transparent; border:1px solid #b98a4b; color:#8a652f; border-radius:999px; }
+      .pv-kbeauty .pv-chips span{ background:#f1dde0; color:#93405a; }
+      .pv-kirby .pv-hero{ background:linear-gradient(170deg,#4a2c17,#2e1a0e 80%); color:#faf3e7; font-family:"Barlow",sans-serif; }
+      .pv-kirby .pv-kicker{ color:#e8d3ae; }
+      .pv-kirby .pv-script{ font-family:"Yellowtail",cursive; font-size:clamp(1.6rem,5vw,2.1rem); color:#e8d3ae; line-height:1; }
+      .pv-kirby .pv-title{ font-family:"Oswald",sans-serif; font-weight:600; text-transform:uppercase; font-size:clamp(1.8rem,5.8vw,2.7rem); }
+      .pv-kirby .pv-board{ margin-top:1rem; background:#faf3e7; color:#2b1a10; border-radius:10px; padding:.7rem .9rem; display:flex; flex-wrap:wrap; gap:.35rem 1.1rem; font-family:"Oswald",sans-serif; font-size:.85rem; letter-spacing:.03em; max-width:30rem; }
+      .pv-kirby .pv-board b{ color:#b3352b; }
+      .pv-kirby .pv-btn{ background:#b3352b; color:#fffaf0; }
+      .pv-kirby .pv-btn.ghost{ background:transparent; border:1px solid #c99e67; color:#e8d3ae; }
+      .pv-kirby .pv-chips span{ border:1px solid rgba(201,158,103,.45); color:#e8d3ae; }
+      .pv-corner .pv-hero{ background:#faf7f1; color:#1c1712; font-family:"Barlow",sans-serif; }
+      .pv-corner .pv-pole{ height:10px; border-radius:99px; background:repeating-linear-gradient(135deg,#8c2321 0 14px,#ffffff 14px 28px,#2e4a62 28px 42px,#ffffff 42px 56px); border:1px solid #ddd3c2; max-width:340px; }
+      .pv-corner .pv-kicker{ color:#8c2321; margin-top:.9rem; }
+      .pv-corner .pv-title{ font-family:"Bebas Neue",sans-serif; font-weight:400; letter-spacing:.02em; font-size:clamp(2.2rem,7vw,3.4rem); }
+      .pv-corner .pv-title em{ font-style:normal; color:#8c2321; }
+      .pv-corner .pv-sub{ color:#5c5347; }
+      .pv-corner .pv-btn{ background:#1c1712; color:#faf7f1; }
+      .pv-corner .pv-btn.ghost{ background:transparent; border:1.5px solid #a87f24; color:#7c5c14; }
+      .pv-corner .pv-chips span{ background:#f1ebe1; border:1px solid #ddd3c2; color:#5c5347; }
+      .pv-bloom .pv-hero{ background:linear-gradient(160deg,#5b2743,#42203a 75%); color:#f9efe9; font-family:"Jost",sans-serif; }
+      .pv-bloom .pv-kicker{ color:#f3d3dc; }
+      .pv-bloom .pv-title{ font-family:"Cormorant Garamond",serif; font-weight:600; font-size:clamp(1.9rem,6vw,2.9rem); }
+      .pv-bloom .pv-title em{ color:#e9a7bc; }
+      .pv-bloom .pv-sub{ color:#dec3cd; }
+      .pv-bloom .pv-btn{ background:#b44e6e; color:#fff; }
+      .pv-bloom .pv-btn.ghost{ background:transparent; border:1px solid #75855f; color:#ccd8b8; }
+      .pv-bloom .pv-chips span{ border:1px solid rgba(243,211,220,.35); color:#f3d3dc; }
+      .pv-tn .pv-hero{ background:#fffbeb; color:#26251f; font-family:"Nunito Sans",sans-serif; }
+      .pv-tn .pv-kicker{ color:#0e5a5a; }
+      .pv-tn .pv-title{ font-family:"Fredoka",sans-serif; font-weight:600; font-size:clamp(1.8rem,5.8vw,2.7rem); color:#0a4444; line-height:1.08; }
+      .pv-tn .pv-title em{ font-style:normal; color:#147a7a; }
+      .pv-tn .pv-hand{ font-family:"Caveat",cursive; font-size:1.35rem; color:#8a6400; }
+      .pv-tn .pv-sub{ color:#5f5d52; }
+      .pv-tn .pv-btn{ background:#147a7a; color:#fff; }
+      .pv-tn .pv-btn.ghost{ background:#ffc91f; border:none; color:#26251f; }
+      .pv-tn .pv-chips span{ background:#e3f1ee; color:#0e5a5a; }
+      /* Controls */
+      .show-controls{ display:flex; align-items:center; gap:.8rem; margin-top:1.1rem; flex-wrap:wrap; }
+      .show-arrow{
+        appearance:none; flex:none; width:52px; height:52px; min-height:52px; border-radius:50%; cursor:pointer;
+        background:var(--deep); color:#fff; border:1px solid var(--deep); font-size:1.25rem; line-height:1;
+        display:inline-flex; align-items:center; justify-content:center; transition:background .15s ease;
+      }
+      .show-arrow:hover{ background:var(--deep-3); }
+      .show-dots{ display:flex; gap:.45rem; flex-wrap:wrap; flex:1; justify-content:center; }
+      .show-dot{
+        appearance:none; width:14px; height:14px; min-height:14px; padding:0; border-radius:50%; cursor:pointer;
+        background:transparent; border:2px solid var(--line-strong);
+      }
+      .show-dot[aria-current="true"]{ background:var(--aqua); border-color:var(--aqua-ink); }
+      .show-count{ font-family:"IBM Plex Mono",monospace; font-size:.8rem; font-weight:600; letter-spacing:.1em; color:var(--ink-2); white-space:nowrap; }
+      .show-pause{
+        appearance:none; font:inherit; font-weight:700; font-size:.85rem; cursor:pointer; min-height:44px;
+        padding:.5rem 1rem; border-radius:999px; border:1px solid var(--line-strong); background:var(--surface); color:var(--ink);
+      }
+      .show-note{ text-align:center; margin-top:1rem; font-size:.9rem; color:var(--ink-2); }
+      .show-note b{ color:var(--ink); }
+      @media (max-width:520px){
+        .show-controls{ gap:.6rem; }
+        .show-dots{ order:3; flex-basis:100%; }
+        .show-count{ margin-left:auto; }
+      }
+    </style>
+
+    <!-- SHOWCASE -->
+    <section class="block tint" id="showcase">
+      <div class="wrap">
+        <div class="sec-head rv">
+          <div class="k">The range</div>
+          <h2>Every business gets its own design — no templates</h2>
+          <p>Auto shops, barbers, salons, tire shops — scroll through the range. Each site below was designed from scratch around that business: its colors, its customers, its personality. If two of these looked alike, we’d have failed.</p>
+        </div>
+        <div class="show-shell rv">
+          <div class="show-frame">
+            <div class="show-viewport" id="showViewport" aria-roledescription="carousel" aria-label="Showcase of websites designed by sTREZless">
+              <div class="show-track" id="showTrack">
+
+                <article class="show-slide" aria-label="1 of 12: BJ's Auto Repair">
+                  <div class="pv pv-bj">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">bjs-auto-repair — Gallatin, TN</span><span class="pv-concept">Concept preview</span></div>
+                    <div class="pv-hero">
+                      <div class="pv-kicker">Auto Repair · Gallatin, TN · Since 2007</div>
+                      <div class="pv-title">Repaired right. The first time. Every time.</div>
+                      <p class="pv-sub">Full-service auto repair with online scheduling and estimates — navy, signal red and chrome, set in condensed caps.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Schedule service</span><span class="pv-btn ghost">Get an estimate</span></div>
+                      <div class="pv-chips"><span>Brakes</span><span>Diagnostics</span><span>Diesel</span><span>Tires</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>BJ’s Auto Repair — Gallatin, TN</b><span>Design system: deep navy &amp; red, Barlow Condensed headlines. Our first client — the flagship the standard was built on.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="2 of 12: Good Ole Boys Offroad">
+                  <div class="pv pv-gob">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">good-ole-boys-offroad — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
+                    <div class="pv-hero">
+                      <div class="pv-kicker">Offroad · Retail · Fabrication · Lafayette, TN</div>
+                      <div class="pv-title">Built for the <em>backroads.</em></div>
+                      <p class="pv-sub">Lifts, fabrication and powder coating for trucks and UTVs — cream, pine green and rust, like a trailhead sign.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Shop the build</span><span class="pv-btn ghost">See services</span></div>
+                      <div class="pv-chips"><span>Lift kits</span><span>Fabrication</span><span>Powder coating</span><span>UTV service</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>Good Ole Boys Offroad — Lafayette, TN</b><span>Design system: cream &amp; pine with rust accents. Same industry as BJ’s — completely different country.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="3 of 12: Jays Auto Repair">
+                  <div class="pv pv-jays">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">jays-auto-repair — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
+                    <div class="pv-hero">
+                      <div class="pv-kicker">Auto Repair · Lafayette, TN</div>
+                      <div class="pv-title">Best price in town. <em>Work done right.</em></div>
+                      <p class="pv-sub">Straight-talking repair with the price promise up front — deep plum, electric purple and bold yellow.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Call the shop</span><span class="pv-btn ghost">Request a quote</span></div>
+                      <div class="pv-chips"><span>Engine work</span><span>Brakes</span><span>Timing</span><span>Diagnostics</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>Jays Auto Repair — Lafayette, TN</b><span>Design system: plum &amp; purple with italic condensed headlines. Loud, fast and price-first — just like the shop.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="4 of 12: Russell Auto Service">
+                  <div class="pv pv-russell">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">russell-auto-service — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
+                    <div class="pv-hero">
+                      <div class="pv-kicker">Auto Service · Hwy 52 · Lafayette, TN</div>
+                      <div class="pv-title">Fixed right. Priced fair. <em>Right here in Lafayette.</em></div>
+                      <p class="pv-sub">A dark, technical look with service-blue highlights — built for a shop that leads with diagnostics and honesty.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Book a repair</span><span class="pv-btn ghost">View services</span></div>
+                      <div class="pv-chips"><span>Diagnostics</span><span>A/C service</span><span>Brakes</span><span>Maintenance</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>Russell Auto Service — Lafayette, TN</b><span>Design system: near-black panels, service blue &amp; amber. A fourth auto shop — a fourth identity.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="5 of 12: Pelico's Tire Shop">
+                  <div class="pv pv-pelico">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">pelicos-tire-shop — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
+                    <div class="pv-hero">
+                      <div class="pv-kicker">Tire Shop · Lafayette, TN</div>
+                      <div class="pv-title">Tires for <em>every budget.</em></div>
+                      <p class="pv-sub">New and used tires, oil changes and brakes — asphalt black, racing red and gold, priced for real life.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Find my tires</span><span class="pv-btn ghost">Call for sizes</span></div>
+                      <div class="pv-chips"><span>New tires</span><span>Used tires</span><span>Oil changes</span><span>Brakes</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>Pelico’s Tire Shop — Lafayette, TN</b><span>Design system: asphalt &amp; racing red with gold. A tire shop that looks like speed, not like a repair shop.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="6 of 12: Escondido Auto Clinic">
+                  <div class="pv pv-escondido">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">escondido-auto-clinic — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
+                    <div class="pv-hero">
+                      <div style="display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap">
+                        <div class="pv-kicker">Auto Clinic · Lafayette, TN</div>
+                        <span class="pv-lang"><b>EN</b><span>ES</span></span>
+                      </div>
+                      <div class="pv-title">Computerized Diagnostics, Done Right</div>
+                      <p class="pv-sub">Electrical diagnostics, A/C and heating — steel-blue siding and hand-painted wine lettering off the shop’s own sign, with a full English / Spanish toggle.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Book diagnostics</span><span class="pv-btn ghost">Llamar ahora</span></div>
+                      <div class="pv-chips"><span>Electrical</span><span>A/C &amp; heat</span><span>Diagnostics</span><span>EN / ES</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>Escondido Auto Clinic — Lafayette, TN</b><span>Design system: steel blue &amp; wine, Cinzel serif headlines — plus a working EN/ES toggle for the customers the shop actually serves.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="7 of 12: Twisted Sisters Hair and Nail Salon">
+                  <div class="pv pv-twisted">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">twisted-sisters — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
+                    <div class="pv-hero">
+                      <div class="pv-script">Twisted Sisters</div>
+                      <div class="pv-kicker" style="margin-top:.5rem">Hair &amp; Nail Salon · Lafayette, TN</div>
+                      <div class="pv-title">Good hair days start in Lafayette.</div>
+                      <p class="pv-sub">Pick your stylist first, then your service — deep plum, wine and rose-gold with a braided-strand feel.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Book your stylist</span><span class="pv-btn ghost">See services</span></div>
+                      <div class="pv-chips"><span>Color</span><span>Cuts</span><span>Nails</span><span>Waxing</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>Twisted Sisters Hair &amp; Nail Salon — Lafayette, TN</b><span>Design system: plum &amp; wine, script wordmark, serif headlines. Booking built the way the salon actually books — stylist first.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="8 of 12: K Beauty Studio">
+                  <div class="pv pv-kbeauty">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">k-beauty-studio — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
+                    <div class="pv-hero">
+                      <div class="pv-kicker">Beauty Studio · Lafayette, TN</div>
+                      <div class="pv-title">Good hair days, made in Lafayette.</div>
+                      <p class="pv-sub">Natural color and low-maintenance blonde — soft porcelain, rose and champagne with arch-framed imagery.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Book a chair</span><span class="pv-btn ghost">Call the studio</span></div>
+                      <div class="pv-chips"><span>Natural color</span><span>Blonding</span><span>Cuts</span><span>Styling</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>K Beauty Studio — Lafayette, TN</b><span>Design system: porcelain &amp; rose with arch frames. Same town, same trade as Twisted Sisters — a deliberately different mood.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="9 of 12: Kirby's Barber Shop">
+                  <div class="pv pv-kirby">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">kirbys-barber-shop — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
+                    <div class="pv-hero">
+                      <div class="pv-script">Kirby’s</div>
+                      <div class="pv-kicker" style="margin-top:.45rem">Barber Shop · Lafayette, Tennessee</div>
+                      <div class="pv-title">A real barber shop, priced off the board.</div>
+                      <div class="pv-board" aria-label="Prices from the board inside the shop"><span>Regular cut <b>$9</b></span><span>Cut &amp; shampoo <b>$15</b></span><span>Shave <b>$12</b></span><span>Tonic <b>$5</b></span></div>
+                      <div class="pv-ctas"><span class="pv-btn">Book a chair</span><span class="pv-btn ghost">Get directions</span></div>
+                      <div class="pv-chips"><span>Walk-ins</span><span>Tue–Fri 8–5</span><span>Sat 7–12</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>Kirby’s Barber Shop — Lafayette, TN</b><span>Design system: walnut paneling, honey tan &amp; price-board red — with the real prices photographed off the board inside the shop.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="10 of 12: Corner Barbershop">
+                  <div class="pv pv-corner">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">corner-barbershop — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
+                    <div class="pv-hero">
+                      <div class="pv-pole" aria-hidden="true"></div>
+                      <div class="pv-kicker">Barbershop · Scottsville Rd · Lafayette, TN</div>
+                      <div class="pv-title">Walk in. <em>Walk out sharp.</em></div>
+                      <p class="pv-sub">Haircuts and shaves on the corner — warm black, oxblood and brass off the classic chair-and-pole trade.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Book a cut</span><span class="pv-btn ghost">Walk-ins welcome</span></div>
+                      <div class="pv-chips"><span>Haircuts</span><span>Shaves</span><span>Mon–Fri 8–8</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>Corner Barbershop — Lafayette, TN</b><span>Design system: oxblood, brass &amp; barber-pole stripe, Bebas headlines. Two barbershops in one town — zero resemblance.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="11 of 12: Studio Bloom">
+                  <div class="pv pv-bloom">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">studio-bloom — Lafayette, TN</span><span class="pv-concept">Concept preview</span></div>
+                    <div class="pv-hero">
+                      <div class="pv-kicker">Salon · Hair, Lashes &amp; Nails · Lafayette, TN</div>
+                      <div class="pv-title">Come in stressed. Leave in <em>full bloom.</em></div>
+                      <p class="pv-sub">Balayage, Brazilian Blowouts, lashes and nails — deep plum and rose petal with an editorial, numbered-row menu.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Book an appointment</span><span class="pv-btn ghost">Browse services</span></div>
+                      <div class="pv-chips"><span>Balayage</span><span>Blowouts</span><span>Lashes</span><span>Nails</span><span>Tanning</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>Studio Bloom — Lafayette, TN</b><span>Design system: plum &amp; rose petal with sage. A third salon system in the same town — editorial where the others are romantic or minimal.</span></div>
+                </article>
+
+                <article class="show-slide" aria-label="12 of 12: Tennessee Tire and Auto Clinic">
+                  <div class="pv pv-tn">
+                    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url">tennessee-tire-auto — Gallatin, TN</span><span class="pv-concept">Concept preview</span></div>
+                    <div class="pv-hero">
+                      <div style="display:flex; justify-content:space-between; align-items:baseline; gap:1rem; flex-wrap:wrap">
+                        <div class="pv-kicker">Tire &amp; Auto Clinic · Gallatin, TN · Since 1984</div>
+                        <span class="pv-hand">family owned!</span>
+                      </div>
+                      <div class="pv-title">One stop for tires, wheels &amp; <em>everything under the hood.</em></div>
+                      <p class="pv-sub">Tires, wheels, full repair and towing — warm cream, teal and sunshine yellow with rounded, friendly type.</p>
+                      <div class="pv-ctas"><span class="pv-btn">Shop tires</span><span class="pv-btn ghost">Call the shop</span></div>
+                      <div class="pv-chips"><span>Tires</span><span>Wheels</span><span>Repair</span><span>Towing</span></div>
+                    </div>
+                  </div>
+                  <div class="show-slide-foot"><b>Tennessee Tire &amp; Auto Clinic — Gallatin, TN</b><span>Design system: cream, teal &amp; sun yellow, Fredoka headlines with a handwritten note. Forty years in business, designed like it.</span></div>
+                </article>
+
+              </div>
+            </div>
+          </div>
+          <div class="show-controls">
+            <button class="show-arrow" id="showPrev" type="button" aria-label="Previous website preview">←</button>
+            <div class="show-dots" id="showDots" role="tablist" aria-label="Choose a website preview"></div>
+            <button class="show-arrow" id="showNext" type="button" aria-label="Next website preview">→</button>
+            <span class="show-count" id="showCount" aria-live="polite">1 / 12</span>
+            <button class="show-pause" id="showPause" type="button" aria-pressed="false">Pause</button>
+          </div>
+          <p class="show-note">These are <b>concept previews built for local businesses</b> — each one a real design, made for that business alone. Yours would start from your business, not from any of these.</p>
         </div>
       </div>
     </section>
@@ -1125,6 +1490,95 @@
         }
         careSwitch.addEventListener("click", function(){ care = !care; renderQuote(); });
         renderQuote();
+      })();
+    </script>
+    <script>
+      (function(){
+        "use strict";
+        var track = document.getElementById("showTrack");
+        if(!track) return;
+        var viewport = document.getElementById("showViewport");
+        var slides = Array.prototype.slice.call(track.children);
+        var dotsBox = document.getElementById("showDots");
+        var countEl = document.getElementById("showCount");
+        var prevBtn = document.getElementById("showPrev");
+        var nextBtn = document.getElementById("showNext");
+        var pauseBtn = document.getElementById("showPause");
+        var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var idx = 0, timer = null, userPaused = false, hoverPaused = false;
+        var DELAY = 4500;
+
+        var dots = slides.map(function(slide, i){
+          var d = document.createElement("button");
+          d.type = "button"; d.className = "show-dot";
+          d.setAttribute("aria-label", "Show preview " + (i + 1) + " of " + slides.length);
+          d.setAttribute("aria-current", i === 0 ? "true" : "false");
+          d.addEventListener("click", function(){ go(i); restart(); });
+          dotsBox.appendChild(d);
+          return d;
+        });
+
+        function render(){
+          track.style.transform = "translateX(" + (-idx * 100) + "%)";
+          dots.forEach(function(d, i){ d.setAttribute("aria-current", i === idx ? "true" : "false"); });
+          countEl.textContent = (idx + 1) + " / " + slides.length;
+        }
+        function go(i){ idx = (i + slides.length) % slides.length; render(); }
+        function next(){ go(idx + 1); }
+        function prev(){ go(idx - 1); }
+
+        function playing(){ return !reduced && !userPaused && !hoverPaused && !document.hidden; }
+        function tick(){
+          stop();
+          if(playing()) timer = setInterval(next, DELAY);
+        }
+        function stop(){ if(timer){ clearInterval(timer); timer = null; } }
+        function restart(){ tick(); }
+
+        prevBtn.addEventListener("click", function(){ prev(); restart(); });
+        nextBtn.addEventListener("click", function(){ next(); restart(); });
+        pauseBtn.addEventListener("click", function(){
+          userPaused = !userPaused;
+          pauseBtn.textContent = userPaused ? "Play" : "Pause";
+          pauseBtn.setAttribute("aria-pressed", userPaused ? "true" : "false");
+          tick();
+        });
+
+        /* Pause on hover / focus / touch */
+        var shell = viewport.closest(".show-shell");
+        ["pointerenter","focusin"].forEach(function(ev){
+          shell.addEventListener(ev, function(){ hoverPaused = true; stop(); });
+        });
+        ["pointerleave","focusout"].forEach(function(ev){
+          shell.addEventListener(ev, function(){
+            if(ev === "focusout" && shell.contains(document.activeElement)) return;
+            hoverPaused = false; tick();
+          });
+        });
+        document.addEventListener("visibilitychange", tick);
+
+        /* Swipe */
+        var startX = null, startY = null;
+        viewport.addEventListener("pointerdown", function(e){
+          startX = e.clientX; startY = e.clientY; hoverPaused = true; stop();
+        });
+        viewport.addEventListener("pointerup", function(e){
+          if(startX === null) return;
+          var dx = e.clientX - startX, dy = e.clientY - startY;
+          if(Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy)){ if(dx < 0) next(); else prev(); }
+          startX = null; startY = null;
+          hoverPaused = false; tick();
+        });
+        viewport.addEventListener("pointercancel", function(){ startX = null; hoverPaused = false; tick(); });
+
+        /* Keyboard arrows when the carousel has focus */
+        shell.addEventListener("keydown", function(e){
+          if(e.key === "ArrowLeft"){ prev(); restart(); }
+          if(e.key === "ArrowRight"){ next(); restart(); }
+        });
+
+        render();
+        tick();
       })();
     </script>
   </body>
