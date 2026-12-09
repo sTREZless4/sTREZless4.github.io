@@ -145,6 +145,8 @@
       .hero .lede{ font-size:clamp(1.05rem,1.7vw,1.3rem); color:#d7e6ea; max-width:36rem; text-shadow:0 2px 18px rgba(0,0,0,.5); }
       .hero .lede b{ color:#fff; font-weight:700; }
       .hero-ctas{ display:flex; gap:.8rem; flex-wrap:wrap; margin-top:2.2rem; }
+      .hero-note{ margin-top:1.15rem; font-size:.98rem; color:#b7cdd4; max-width:36rem; text-shadow:0 2px 14px rgba(0,0,0,.5); }
+      .hero-note a{ color:var(--gold); font-weight:700; white-space:nowrap; }
       /* Telemetry strip — the company's numbers, read like flight data */
       .telemetry{
         position:relative; z-index:2; border-top:1px solid rgba(169,195,201,.3);
@@ -502,6 +504,8 @@
       .final h2 .hl{ color:var(--aqua-bright); }
       .final p{ color:#d7e6ea; max-width:38rem; margin:0 auto 2.2rem; font-size:1.1rem; }
       .final .hero-ctas{ justify-content:center; margin-top:0; }
+      .final .final-note{ margin:1.7rem auto 0; font-size:1rem; }
+      .final-note a{ color:var(--gold); font-weight:700; white-space:nowrap; }
       footer{ background:var(--abyss); color:var(--muted); padding:2.4rem 0 2.6rem; font-size:.9rem; border-top:1px solid var(--line); }
       footer .wrap{ display:flex; gap:1rem 2rem; flex-wrap:wrap; justify-content:space-between; align-items:baseline; }
       footer .wm{ font-size:1.25rem; }
@@ -522,7 +526,7 @@
           <a href="#pricing">Pricing</a>
         </nav>
         <div class="spacer"></div>
-        <a class="tel" href="tel:+16155498468">(615) 549-8468</a>
+        <a class="tel" href="sms:+16155498468" aria-label="Text us at (615) 549-8468">Text (615) 549-8468</a>
         <a class="btn btn-aqua btn-sm" href="#builder">Price my website</a>
       </div>
     </header>
@@ -536,9 +540,11 @@
         <h1>Your business,<br /><span class="hl">impossible</span><br />to ignore <span class="amb">online.</span></h1>
         <p class="lede">I’m <b>LaTrez Newsom</b>, founder of sTREZless Web Design, based in the <b>Nashville area</b>. I build flagship websites for businesses <b>anywhere</b> — the kind customers judge you by <b>before they ever pick up the phone</b>. No templates that look like everyone else. No tech headaches. Just a site that brings in calls, wherever your business is.</p>
         <div class="hero-ctas">
-          <a class="btn btn-aqua" href="#proof">See the proof</a>
+          <a class="btn btn-aqua" href="sms:+16155498468">Text to get started</a>
+          <a class="btn btn-ghost" href="#proof">See the proof</a>
           <a class="btn btn-ghost" href="#audit">Grade my current site — free</a>
         </div>
+        <p class="hero-note">Texting is the fastest way to reach me. Prefer to talk? <a href="tel:+16155498468">Call (615) 549-8468</a> — calls are by appointment.</p>
       </div>
       <div class="telemetry" aria-label="Key facts">
         <div class="wrap">
@@ -1356,7 +1362,7 @@
           </div>
           <div class="local-points">
             <div><span class="mono">01</span><p><b>Local? I can come see your business in person.</b> Real photos, real talk, real understanding of how a Nashville-area business day actually runs.</p></div>
-            <div><span class="mono">02</span><p><b>Not local? Same standard, same process.</b> The audit, the draft, the tuning and the launch all run fine over phone, text and email — wherever your business is.</p></div>
+            <div><span class="mono">02</span><p><b>Not local? Same standard, same process.</b> The audit, the draft, the tuning and the launch all run fine over text, email and phone — wherever your business is.</p></div>
             <div><span class="mono">03</span><p><b>One point of contact.</b> You deal with the person who designed your site — me — not a ticket queue.</p></div>
           </div>
         </div>
@@ -1407,10 +1413,11 @@
         <h2>Your next customer is<br />Googling you <span class="hl">tonight.</span></h2>
         <p>What they find decides whether your phone rings. Start with the free audit, see your score, and let’s make sure the answer is you.</p>
         <div class="hero-ctas">
-          <a class="btn btn-aqua" href="#audit">Run my free audit</a>
+          <a class="btn btn-aqua" href="sms:+16155498468">Text to get started</a>
+          <a class="btn btn-ghost" href="#audit">Run my free audit</a>
           <a class="btn btn-ghost" href="#builder">Price my website — $750 flat</a>
-          <a class="btn btn-gold" href="tel:+16155498468">Call (615) 549-8468</a>
         </div>
+        <p class="final-note">Prefer to talk? Calls are by appointment — <a href="tel:+16155498468">call (615) 549-8468</a>.</p>
       </div>
     </div>
 
@@ -1418,7 +1425,7 @@
       <div class="wrap">
         <span class="wm">s<em>TREZ</em>less <span style="font-weight:600; font-size:.85rem; letter-spacing:.3em; color:var(--muted)">WEB DESIGN</span></span>
         <span>LaTrez Newsom · Based in Nashville, TN · Building websites for businesses anywhere · <a href="https://strezlesswebdesign.com" target="_blank" rel="noopener">strezlesswebdesign.com</a></span>
-        <span><a class="tel" href="tel:+16155498468">(615) 549-8468</a> · Flagship proof: <a href="#proof">BJ’s Auto Repair, Gallatin</a> · Nashville photo: <a href="https://www.travelledroad.com" target="_blank" rel="noopener">Travelled Road</a></span>
+        <span><a href="sms:+16155498468">Text us</a> · <a class="tel" href="tel:+16155498468">(615) 549-8468</a> — calls by appointment · Flagship proof: <a href="#proof">BJ’s Auto Repair, Gallatin</a> · Nashville photo: <a href="https://www.travelledroad.com" target="_blank" rel="noopener">Travelled Road</a></span>
       </div>
     </footer>
 
