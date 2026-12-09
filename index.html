@@ -157,7 +157,15 @@
       .proof-chip b{ display:block; font-size:1rem; line-height:1.25; margin-top:.2rem; }
       .proof-chip span{ font-size:.82rem; color:var(--ink-2); }
       @media (max-width:980px){ .phone{ bottom:-30px; } .proof-chip{ left:0; } }
-      @media (max-width:520px){ .proof-chip{ position:static; margin-top:64px; max-width:none; transform:none; } .phone{ width:150px; bottom:-24px; } }
+      @media (max-width:520px){
+        /* Stack the hero visual: browser shot, then the proof copy at full
+           width, then the phone in normal flow below it — nothing absolute,
+           so the phone can never cover a word of the copy. */
+        .hero-vis{ display:flex; flex-direction:column; }
+        .browser{ order:1; }
+        .proof-chip{ order:2; position:static; margin-top:1.4rem; max-width:none; transform:none; }
+        .phone{ order:3; position:static; width:168px; margin:1.4rem auto 0; }
+      }
 
       /* ---------- Marquee ---------- */
       .marquee{ background:var(--aqua); color:#04241f; overflow:hidden; border-block:3px solid var(--deep); }
